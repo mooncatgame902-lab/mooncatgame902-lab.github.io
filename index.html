@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>輪迴尖塔</title>
+<meta name="claude:search" content="輪迴尖塔：手繪蝕刻風格的單機卡牌構築 Roguelike。玩家扮演戰士，在分岔地圖上選路、以卡牌進行速度條回合戰鬥，收集飾品與裝備，挑戰三層尖塔的 BOSS。Deck-building roguelike card battler game in Traditional Chinese.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2a2622">
+<link rel="icon" href="img/pendant.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="screen"></div>
+  <canvas id="fx" width="1600" height="900"></canvas>
+  <svg id="arrow" viewBox="0 0 1600 900"></svg>
+  <div id="over"></div>
+  <div id="coach"></div>
+  <div id="toasts"></div>
+  <div id="tip"></div>
+  <div id="fade"></div>
+</div>
+<div id="rotate"><b>請將裝置轉為橫向</b><span>輪迴尖塔以橫向畫面遊玩。</span></div>
+<noscript>這款遊戲需要 JavaScript 才能執行。</noscript>
+<script src="js/data.js"></script>
+<script src="js/art.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/battle.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
